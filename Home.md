@@ -1,1 +1,16 @@
-Welcome to the summary wiki!
+日常总结集锦
+-
+>工具
+
+   1.[git](git.html)
+
+   2.[node环境搭建](node环境搭建.html)
+   
+>常用功能
+
+   1.[监听并阻止页面返回](监听并阻止页面返回.html)
+
+   2.[overflow:scroll卡顿问题](overflowScroll卡顿.html)
+
+
+>[兼容性](兼容性.html)
