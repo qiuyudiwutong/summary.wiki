@@ -41,3 +41,7 @@ AnyProxy是一个开放式的HTTP代理服务器。
  <small>解析https请求的原理是中间人攻击（man-in-the-middle），用户必须信任AnyProxy生成的CA证书，才能进行后续流程</small>
  
  `方法： 访问http://127.0.0.1:8002页面,页面左侧有RootCA按钮，点开后可手机扫码安装`
+
+>**已知问题**
+ 
+<small>暂不支持ws的抓取</small>
