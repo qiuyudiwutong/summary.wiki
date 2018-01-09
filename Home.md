@@ -6,6 +6,9 @@
 
    2.[node环境搭建](node环境搭建.html)
    
+   3.[打包工具parcel](parcel.html)
+
+   
 >常用功能
 
    1.[监听并阻止页面返回](监听并阻止页面返回.html)
