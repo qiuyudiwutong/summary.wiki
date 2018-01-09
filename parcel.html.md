@@ -1,4 +1,5 @@
-###parcel初试
+parcel初试
+
 1.**优点**： 不需要配置，装好即用 测试包括ES6/vue/sass 均可自动编译，浏览器热更新，简单易上手，快速
 
 2.**与webpack对比**：https://juejin.im/post/5a439fd7518825455f2f91a7 （拜读）
