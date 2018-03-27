@@ -9,6 +9,8 @@
    3.[打包工具parcel](parcel.html)
 
    4.[抓包工具-anyProxy](anyproxy.html)
+
+   5.[chrome解除跨域限制](chrome解除跨域限制.html)
    
 >常用功能
 
