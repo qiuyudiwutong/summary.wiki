@@ -2,25 +2,25 @@
 -
 >工具
 
-   - [git](git.html)
+   - [git](git)
 
-   - [node环境搭建](node环境搭建.html)
+   - [node环境搭建](node环境搭建)
    
-   - [打包工具parcel](parcel.html)
+   - [打包工具parcel](parcel)
 
-   - [抓包工具-anyProxy](anyproxy.html)
+   - [抓包工具-anyProxy](anyproxy)
 
-   - [chrome解除跨域限制](chrome解除跨域限制.html)
+   - [chrome解除跨域限制](chrome解除跨域限制)
    
 >框架
 
-   - [react 基础篇](reactBasic.html)
+   - [react 基础篇](reactBasic)
 
 >常用功能
 
-   - [监听并阻止页面返回](监听并阻止页面返回.html)
+   - [监听并阻止页面返回](监听并阻止页面返回)
 
-   - [overflow:scroll卡顿问题](overflowScroll卡顿.html)
+   - [overflow:scroll卡顿问题](overflowScroll卡顿)
 
 
->[兼容性](兼容性.html)
+>[兼容性](兼容性)
