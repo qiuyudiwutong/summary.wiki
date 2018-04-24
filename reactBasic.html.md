@@ -7,9 +7,9 @@
 
 [4.条件渲染](#条件渲染)
 
-[5.列表(Lists) 和 键(Keys)](#列表(Lists)和键(Keys))
+[5.列表(Lists) 和 键(Keys)](#ListsKeys)
 
-[6.表单Forms](#表单Forms)
+[6.表单Forms](#Forms)
 
 
 <i id="组件"/>
@@ -262,7 +262,7 @@ if else 一样的使用
     }
 ```
 
-<i id="列表(Lists)和键(Keys)">
+<i id="ListsKeys">
 
 [列表(Lists) 和 键(Keys)](http://www.css88.com/react/docs/lists-and-keys.html)
 -
@@ -309,7 +309,7 @@ if else 一样的使用
     );
 ```
 
-<i id="表单Forms"/>
+<i id="Forms"/>
 
 [表单Forms](http://www.css88.com/react/docs/forms.html)
 -
