@@ -1,7 +1,7 @@
 
 [1.组件](#组件)
 
-[2.状态](#状态)
+[2.状态](#state)
 
 [3.处理事件](#处理事件)
 
@@ -76,7 +76,7 @@
 ```
 
 
-<i id="状态"/>
+<i id="state"/>
 
 [状态(state)](http://www.css88.com/react/docs/state-and-lifecycle.html)
 -
