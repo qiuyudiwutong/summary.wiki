@@ -1,8 +1,11 @@
 [组件](#组件)
+[组件](#组件)
+[组件](#组件)
 
 
 
-<div id="组件"></div>
+<i id="组件"/>
+
 [组件](http://www.css88.com/react/docs/components-and-props.html)
 -
 *组件名称总是以大写字母开始。<br/>
