@@ -1,4 +1,8 @@
-[组件](http://www.css88.com/react/docs/components-and-props.html)
+[组件](#组件)
+
+
+
+<div id="组件"></div>[组件](http://www.css88.com/react/docs/components-and-props.html)
 -
 *组件名称总是以大写字母开始。<br/>
 *组件必须返回一个单独的根元素。<br/>
