@@ -75,6 +75,7 @@
 
 ```
 
+
 <i id="状态"/>
 
 [状态(state)](http://www.css88.com/react/docs/state-and-lifecycle.html)
@@ -198,6 +199,7 @@ JSX回调中需注意this指向。在类中必须要绑定this，如果忘记绑
     }
 ```
 
+
 <i id="条件渲染"/>
 
 [条件渲染](http://www.css88.com/react/docs/conditional-rendering.html)
@@ -262,7 +264,7 @@ if else 一样的使用
     }
 ```
 
-<i id="ListsKeys">
+<i id="ListsKeys"/>
 
 [列表(Lists) 和 键(Keys)](http://www.css88.com/react/docs/lists-and-keys.html)
 -
