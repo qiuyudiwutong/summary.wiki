@@ -1,8 +1,9 @@
-[组件](#组件)
-[组件](#组件)
-[组件](#组件)
-
-
+[1.组件](#组件)
+[2.状态](#状态)
+[3.处理事件](#处理事件)
+[4.条件渲染](#条件渲染)
+[5.列表(Lists) 和 键(Keys)](#列表(Lists)和键(Keys))
+[6.表单Forms](#表单Forms)
 
 <i id="组件"/>
 
@@ -66,7 +67,7 @@
     );
 
 ```
-
+<i id="状态"/>
 [状态(state)](http://www.css88.com/react/docs/state-and-lifecycle.html)
 -
 *state 和 props 类似，但是它是私有的，并且由组件本身完全控制。<br/>
@@ -118,7 +119,7 @@ state更新可能是异步的
      counter: prevState.counter + props.increment,
    }))
 ```
-
+<i id="处理事件"/>
 [处理事件](http://www.css88.com/react/docs/handling-events.html)
 -
 
@@ -185,7 +186,7 @@ JSX回调中需注意this指向。在类中必须要绑定this，如果忘记绑
       }));
     }
 ```
-
+<i id="条件渲染"/>
 [条件渲染](http://www.css88.com/react/docs/conditional-rendering.html)
 -
 if else 一样的使用
@@ -247,7 +248,7 @@ if else 一样的使用
       )
     }
 ```
-
+<i id="列表(Lists)和键(Keys)">
 [列表(Lists) 和 键(Keys)](http://www.css88.com/react/docs/lists-and-keys.html)
 -
 多组件渲染 map函数
@@ -292,7 +293,7 @@ if else 一样的使用
       document.getElementById('root')
     );
 ```
-
+<i id="表单Forms"/>
 [表单Forms](http://www.css88.com/react/docs/forms.html)
 -
 受控组件<br/>
